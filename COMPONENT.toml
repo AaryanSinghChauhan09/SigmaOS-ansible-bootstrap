@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-ansible-bootstrap"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "Ansible-based configuration bootstrap for SigmaOS"
+upstream = []
+
+[contract]
+provides = ["component"]
+depends_on = ["SigmaOS-system"]
+
+[maturity]
+status = "Implemented"
+test_evidence = "Compiles and passes AAA unit tests"
+next_milestone = "Hardware and runtime integration"
