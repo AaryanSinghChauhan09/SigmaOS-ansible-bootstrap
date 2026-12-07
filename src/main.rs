@@ -74,12 +74,7 @@ fn main() {
         }
         Some("list") => {
             for p in mgr.playbooks.values() {
-                println!(
-                    "{} [{}] {} task(s)",
-                    p.id,
-                    format!("{:?}", p.status),
-                    p.tasks.len()
-                );
+                println!("{} [{:?}] {} task(s)", p.id, p.status, p.tasks.len());
             }
         }
         Some("hosts") => {
