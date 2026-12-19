@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ansible-bootstrap-maintenance
-description: Maintain SigmaOS-ansible-bootstrap (system): Ansible-based configuration bootstrap for SigmaOS
+description: "Maintain SigmaOS-ansible-bootstrap (system): Ansible-based configuration bootstrap for SigmaOS"
 ---
 
 # SigmaOS-ansible-bootstrap Maintenance & Parity Skill
