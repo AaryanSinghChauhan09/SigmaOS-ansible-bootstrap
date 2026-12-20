@@ -17,7 +17,7 @@ Part of the SigmaOS multi-repository component ecosystem.
 
 ## See Also
 
-- [SigmaOS-wifi](../SigmaOS-wifi/README.md) — Wi-Fi management- [SigmaOS-clipboard-manager](../SigmaOS-clipboard-manager/README.md) — clipboard manager
+- [SigmaOS-wifi](https://github.com/AaryanSinghChauhan09/SigmaOS-wifi) — Wi-Fi management- [SigmaOS-clipboard-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard-manager) — clipboard manager
 
 ## Commands
 
