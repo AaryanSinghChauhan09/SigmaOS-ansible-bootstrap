@@ -4,7 +4,7 @@
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~513 non-empty LOC
 - **Tests:** none detected
-- **Provides:** `component`
+- **Provides:** `sigmaos-ansible-bootstrap`
 - **Depends on:** `SigmaOS-system`
 
 ## CLI
