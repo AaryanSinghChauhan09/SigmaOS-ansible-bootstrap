@@ -6,7 +6,7 @@ Ansible-based configuration bootstrap for SigmaOS
 
 SigmaOS-ansible-bootstrap is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `sigmaos-ansible-bootstrap`
 
 **Depends on:** `SigmaOS-system`
 
