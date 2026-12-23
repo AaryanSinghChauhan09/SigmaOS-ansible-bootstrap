@@ -3,7 +3,7 @@
 - **Description:** Ansible-based configuration bootstrap for SigmaOS
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~513 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-ansible-bootstrap`
 - **Depends on:** `SigmaOS-system`
 
